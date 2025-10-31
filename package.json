@@ -1,0 +1,16 @@
+{
+  "name": "rtmp-radioco-bridge",
+  "version": "1.0.0",
+  "description": "RTMP server that automatically streams audio to radio.co",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-media-server": "^2.6.3"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}

@@ -1,0 +1,21 @@
+FROM node:18-alpine
+
+# Install FFmpeg
+RUN apk add --no-cache ffmpeg
+
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+
+# Install dependencies
+RUN npm install --production
+
+# Copy application files
+COPY server.js ./
+
+# Expose ports
+EXPOSE 3000 1935
+
+# Start the application
+CMD ["node", "server.js"]
